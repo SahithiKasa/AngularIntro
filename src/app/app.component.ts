@@ -29,7 +29,7 @@ export class AppComponent {
 
 
   evtClick() {
-    console.log("Button Failed!!!");
+    console.log("Button Fired!!!");
   }
   evt2Click() {
     console.log("Hello world");
