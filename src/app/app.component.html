@@ -7,24 +7,49 @@
 <!-- * * * * * * * to get started with your project! * * * * * * * * -->
 <!-- * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * -->
 
-<p>{{subjectName}}:{{title}}</p>
+<!-- string interpolation techinque -->
+<p>{{subjectName}} : {{title}}</p>
 <p>{{getCustomerName()}}</p>
 <p>{{getManagerDetails()}}</p>
 
-<input type="text" value="Admin"/>
-<input type="text" [value]="customerRole"/>
-Male or Female ?:<input [type]="inputtype"/>
-<a [href]="linkName">misardacademy </a>
-<img src="imagesource"/>
-    <button (click)="evtClick();evt2Click()">Click</button>"
-    <p (mouseOver)="evtMouseOver()">{{subjectName}} and {{title}}</p>
-<p (mouseOver)="evtMouseOver_1('Madan')">{{subjectName}} and {{title}}</p>
- <p (mouseover)="evtMouseOver_2($event)">
-    Third Paragraph</p> 
- 
 
- <!--<p (click)="evtPKeyEvent($event)">
-    fourth Paragraph</p>  
+<!-- Property data binding -->
+
+
+<input type ="text" value="Admin"/>
+<input type="text" [value]="customerRole" />
+Male or Female ?: <input [type]="inputtype" />
+<!-- <input type="checkbox" /> -->
+<a [href]="linkName">Misard Link</a>
+<!-- <img [src] ="imagesource"/> -->
+
+
+a
+<!--Button click , mouse over , mouse leave , key press-->
+<button (click)="evtClick();evt2Clikc()">Click</button>
+<p (mouseover)="evtMouseOver()">{{subjectName}} and {{title}}</p>
+
+
+<!-- $event use case : you can get the element details  -->
+
+<p (mouseover)="evtMouseOver_1('Madan')">
+    {{subjectName}} and {{title}}</p>
+
+
+
+<!-- <p (mouseover)="evtMouseOver_2($event)">
+    Third Paragraph</p> -->
+
+<!-- 
+ <p (click)="evtPKeyEvent($event)">
+    fourth Paragraph</p>  -->
+
+
+<input
+ type="text" 
+(keyup)="evtKeyEvent($event)"
+>
+  
  
  
 
