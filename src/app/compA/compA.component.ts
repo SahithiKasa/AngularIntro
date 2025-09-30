@@ -14,5 +14,19 @@ import { Component } from "@angular/core";
     }
 )
 export class CompAComponent{
+ divColor = "green";
+     fontColor = 'white';
+
+
+     isAdmin = false;
+
+     
+     
+     
+     
+     btnClick(){
+        this.divColor = "red";
+        this.fontColor = 'yellow';
+     }
 
 }
