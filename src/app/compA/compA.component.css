@@ -1,3 +1,15 @@
 p{
     background-color:blueviolet;
 }
+    .redparagraph{
+     background-color: red;
+}
+
+
+.goodEmployee{
+    background-color: green;
+}
+
+.badEmployee{
+    background-color: yellow;
+}
