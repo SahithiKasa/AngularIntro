@@ -1,15 +1,41 @@
-p{
-    background-color:blueviolet;
+p {
+  background-color: white;
 }
-    .redparagraph{
-     background-color: red;
+
+.redparagraph {
+  background-color: red;
+}
+
+
+.goodEmployee {
+  background-color: green;
+}
+
+.badEmployee {
+  background-color: yellow;
 }
 
 
-.goodEmployee{
-    background-color: green;
+
+online {
+  color: green;
 }
 
-.badEmployee{
-    background-color: yellow;
+.offline {
+  color: gray;
+}
+
+.busy {
+  color: red;
+}
+
+
+button {
+  padding: 10px 20px;
+  border: none;
+  cursor: pointer;
+}
+.Active {
+  background-color: green;
+  color: white;
 }

@@ -8,74 +8,74 @@ import { Component } from "@angular/core";
 
 @Component(
     {
-        selector    : 'comp-A',
-        templateUrl : './compA.component.html',
-        styleUrls   : ['./compA.component.css']
+        selector: 'comp-A',
+        templateUrl: './compA.component.html',
+        styleUrls: ['./compA.component.css']
     }
 )
-export class CompAComponent{
- divColor = "green";
-     fontColor = 'white';
+export class CompAComponent {
+    divColor = "green";
+    fontColor = 'white';
 
 
-     isAdmin = false;
-
-     
-     
-     
-     
-     btnClick(){
-        this.divColor = "red";
-        this.fontColor = 'yellow';
-     }
+    isAdmin = true;
 
 
 
-     colorType = "brown";
-     employeeType = "Bad";
 
 
-      dummyKey = "madan!1234";
-
-      //myPasswordKey = "!223444!!!*88866^&^";
-
-      myPasswordKey = "**************";
-
-
-      RoleID = 10;   //Adminstartor
-
-      myName = "mohan";
+    btnClick() {
+        this.divColor = "blue";
+        this.fontColor = 'black';
+    }
 
 
 
-      evtClickMe(element:any , element1:any){
+    colorType = "brown";
+    employeeType = "Bad";
+
+
+    dummyKey = "madan!1234";
+
+    //myPasswordKey = "!223444!!!*88866^&^";
+
+    myPasswordKey = "**************";
+
+
+    RoleID = 10;   //Adminstartor
+
+    myName = "mohan";
+
+
+
+    evtClickMe(element: any, element1: any) {
         console.log(element);
         console.log(element1);
-      }
+    }
 
 
-//                      0        1      2
-Studentnames = ["Ram" , "Sam" , "John"];
+    //                      0        1      2
+    Studentnames = ["Ram", "Sam", "John"];
 
 
-Students = [
-    {id : 101 , name :"Ram"},
-    {id : 201 , name :"Sam"},
-    {id : 301 , name :"John"}
-];
+    Students = [
+        { id: 101, name: "Ram" },
+        { id: 201, name: "Sam" },
+        { id: 301, name: "John" }
+    ];
 
 
-studnetID  = 100;   //Ram
+    studnetID = 100;   //Ram
 
 
-      ///list of data each value print 
+    ///list of data each value print 
 
-      //foreach , for 
+    //foreach , for 
 
 
-// switch(____)
-//    case
-//    case
+    // switch(____)
+    //    case
+    //    case
 
 
 
@@ -85,7 +85,55 @@ studnetID  = 100;   //Ram
 
     //  }
     //  else {  }
+        
+//ngclass prac//
+    status = 'busy';
+
+
+
+
+
+    isActive = false;
+
+    toggleActive() {
+        this.isActive = !this.isActive;
+    }
+
+
+
+showValue(value: string) {
+    alert('You entered: ' + value);
+  }
+
+//ngif -else practice//
+
+isLoggedIn = false;
+ 
+  toggleLogin() {
+    this.isLoggedIn = !this.isLoggedIn;
+  }
+  
+//ngfor prac//
+
+students=[
+    {name:'sahithi',age:22},
+    {name:'akhi',age:24},
+     {name:'sam',age:22},
+]
+//example 2//
+
+fruits=['Apple','Banana','Cherry','Mango'];
+
+
+//ng switch prac//
+day='Monday';
+
 
 }
+
+
+
+
+  
 
 

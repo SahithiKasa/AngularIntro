@@ -12,23 +12,22 @@ ngSwitch -->
 
 <button (click)="btnClick()">Click Me</button>
 <div [ngStyle]="{'background-color':divColor ,
-                 'color':fontColor}"> 
+                 'color':fontColor}">
     This is the Div by ngStle</div>
 
 
-<div [ngStyle]="{'background-color': isAdmin == true ? divColor:'pink'}"> 
-   Hello world</div>
+<div [ngStyle]="{'background-color': isAdmin == true? divColor:'pink'}">
+    Hello world</div>
 
-   <!-- 1. class -->
+<!-- 1. class -->
 
-<div class ="redparagraph" >This is other Div</div>
+<div class="redparagraph">This is other Div</div>
 
 
-<div [ngClass] ="colorType == 'red'?'redparagraph':''" >
+<div [ngClass]="colorType == 'red'?'redparagraph':''">
     This is other Div</div>
-  
-<div 
-[ngClass] ="employeeType == 'Good'?'goodEmployee':'badEmployee'">
+
+<div [ngClass]="employeeType == 'Good'?'goodEmployee':'badEmployee'">
     Employee Type {{employeeType}}
 </div>
 
@@ -37,7 +36,7 @@ ngSwitch -->
 <!-- texbox button -->
 
 <div *ngIf="RoleID ==1;else template">
-     Secreat Key {{myPasswordKey}}: 
+    Secreat Key {{myPasswordKey}}:
 </div>
 
 
@@ -48,7 +47,7 @@ ngSwitch -->
 
 <ng-template #template>
     <div>
-      {{RoleID}} :  You are not Admin. Please cross-check withyour id 
+        {{RoleID}} : You are not Admin. Please cross-check withyour id
     </div>
 </ng-template>
 
@@ -56,11 +55,11 @@ ngSwitch -->
 
 
 <div *ngIf="myName == 'madan'">
-     I am in Bangolore...
+    I am in Bangolore...
 </div>
 
 
-<!-- Localref # --> 
+<!-- Localref # -->
 <p #myWord>Hello world</p>
 <p #myWord1>Hello world</p>
 <button (click)="evtClickMe(myWord, myWord1)">Click Me</button>
@@ -121,4 +120,83 @@ ngSwitch -->
 
     <p *ngSwitchDefault=""> Unable to find studnet. </p>
 
+</div>
+
+
+
+<!--ngclass practice-->
+
+<p [ngClass]="{
+  'online': status === 'online',
+  'offline': status === 'offline',
+  'busy': status === 'busy'
+}">
+    User is {{ status }}
+</p>
+
+<button (click)="toggleActive()" [ngClass]="{'Active': isActive}">
+
+    {{isActive ? 'Active': 'Inactive'}}
+
+
+
+
+</button>
+
+
+
+
+<!--local ref-->
+<input #myInput type="text" placeholder="Enter your name">
+<button (click)="showValue(myInput.value)">Show Value</button>
+
+
+
+<!--ngif and else-->
+
+
+<div *ngIf="isLoggedIn;else notLoggedIn">
+    <h2>Welcome back,user!</h2>
+</div>
+<ng-template #notLoggedIn>
+    <h2> please login</h2>
+</ng-template>
+
+<button (click)="toggleLogin()">Toggle Login</button>
+
+
+<!--ngfor practice-->
+
+<h1>Students list</h1>
+<ul>
+    <li *ngFor="let student of students">
+        Name:{{student.name}}, Age:{{student.age}}
+
+    </li>
+</ul>
+
+<!--example 2-->
+<h2>Fruits List with Context Variables</h2>
+
+<ul style="list-style-type: square;">
+    <li *ngFor="let fruit of fruits; let i = index; let first = first;
+     let last = last; let odd = odd; let even = even">
+        {{ i + 1 }}. {{ fruit }}
+        <span *ngIf="first">👉 First Item</span>
+        <span *ngIf="last">🍒 Last Item</span>
+        <span *ngIf="odd">(Odd)</span>
+        <span *ngIf="even">(Even)</span>
+    </li>
+</ul>
+
+
+<!--ngswitch practice-->
+
+<h2>What’s happening today?</h2>
+ 
+<div [ngSwitch]="day">
+  <p *ngSwitchCase="'Monday'">Start the week with energy!</p>
+  <p *ngSwitchCase="'Friday'">Almost weekend!</p>
+  <p *ngSwitchCase="'Sunday'">Relax, it’s Sunday!</p>
+  <p *ngSwitchDefault>Just another day.</p>
 </div>

@@ -1,4 +1,3 @@
-
 <!-- <input [value]="customerRole" />
 <a     [href]="linkName">Misard Link</a>
 <select [value]="RoleId">
@@ -9,19 +8,17 @@
 <br> -->
 
 
-<input  
-[ngModel]="customerRole" 
-(ngModelChange)="evtngModelChange($event)" />
+<input [ngModel]="customerRole" (ngModelChange)="evtngModelChange($event)" />
 
-<p>{{customerRole}}</p> 
+<p>{{customerRole}}</p>
 
 <!-- [(ngModel)] =  [ngModel] + (ngModelChange) -->
 
 
 <input [(ngModel)]="SubjectName">
-<p>{{SubjectName}}</p> 
-<p>{{SubjectName}}</p> 
-<p>{{SubjectName}}</p> 
+<p>{{SubjectName}}</p>
+<p>{{SubjectName}}</p>
+<p>{{SubjectName}}</p>
 <h1>{{SubjectName}}</h1>
 
 
@@ -42,4 +39,19 @@
  -->
 
 
- <!-- Directive : which is useful to add behaviour of the element -->
+<!-- Directive : which is useful to add behaviour of the element -->
+<input type="text" [(ngModel)]="username" />
+<p>Hello,{{username}}!</p>
+
+
+<input type="text" [(ngModel)]="username1" placeholder="Enter your name" />
+<p>Hello,{{username1}}</p>
+
+
+<input type="text" [ngModel]="username2" (ngModelChange)="onNameChange($event)" placeholder="Type your name" />
+<p>Welcome{{username2}}</p>
+
+
+
+<input type="text" (ngModel)="message" (input)="onInput($event)" placeholder="Type a message" />
+<p>You typed:{{message}}</p>

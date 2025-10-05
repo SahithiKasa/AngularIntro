@@ -7,57 +7,57 @@ import { Component } from '@angular/core';
 })
 export class CompBComponent {
 
-   RoleId = 2;
+  RoleId = 2;
 
-    // Roles = [{
-    //    'Admin': 1,
-    //    'Non-ad'
-    // }]
+  // Roles = [{
+  //    'Admin': 1,
+  //    'Non-ad'
+  // }]
 
   //String interpolation
-   subjectName:string = "Angular";
-   title:string      = "Basic App"
-   getCustomerName():string{
-        return "Robert.Jr";
-   }
-   getManagerDetails():string{
+  subjectName: string = "Angular";
+  title: string = "Basic App"
+  getCustomerName(): string {
+    return "Robert.Jr";
+  }
+  getManagerDetails(): string {
     return "John from UK";
-   }
+  }
 
-   //Propery Data binding
-   customerRole = "Admin";
-   inputtype = "text";
-   linkName = "https://misardacademy.com/courses/courses-main/angular-training";
-   imagesource = "https://misard.com/assets/img/madan.png";
-   //inputtype = "checkbox";
+  //Propery Data binding
+  customerRole = "Admin";
+  inputtype = "text";
+  linkName = "https://misardacademy.com/courses/courses-main/angular-training";
+  imagesource = "https://misard.com/assets/img/madan.png";
+  //inputtype = "checkbox";
 
 
-  evtClick(){
-      console.log("Button Fired!!!!");
+  evtClick() {
+    console.log("Button Fired!!!!");
   }
 
 
-  evt2Clikc(){
+  evt2Clikc() {
     console.log("Hello World!!!!");
   }
 
 
-  evtMouseOver(){
+  evtMouseOver() {
     console.log("Your cursor move to the paragraph  !!!!");
   }
 
-  evtMouseOver_1(testVAlue:string){
+  evtMouseOver_1(testVAlue: string) {
     console.log(testVAlue);
   }
 
- evtMouseOver_2(eventDetails:MouseEvent){
-   // console.log(eventDetails);
+  evtMouseOver_2(eventDetails: MouseEvent) {
+    // console.log(eventDetails);
     // let a:unknown = "madan";
     // let name = a as string
-     let paragraph = eventDetails.target as HTMLParagraphElement;
-     window.alert(paragraph.innerText);   //Third Paragraph
+    let paragraph = eventDetails.target as HTMLParagraphElement;
+    window.alert(paragraph.innerText);   //Third Paragraph
 
-   // i want to get the text of the paragraph       //Third Paragraph
+    // i want to get the text of the paragraph       //Third Paragraph
 
     //alert message
 
@@ -67,31 +67,52 @@ export class CompBComponent {
   }
 
 
-  evtKeyEvent(eventDetails:KeyboardEvent){
+  evtKeyEvent(eventDetails: KeyboardEvent) {
     //console.log(eventDetails);
     let input = eventDetails.target as HTMLInputElement;
     console.log(input.value);
   }
 
 
-  evtngModelChange($event:string){
-     console.log($event);
-     this.customerRole = $event;  //single step
-    }
+  evtngModelChange($event: string) {
+    console.log($event);
+    this.customerRole = $event;  //single step
+  }
 
 
 
-    SubjectName = "Angular";
-
-
-
-
+  SubjectName = "Angular";
 
 
 
 
+  username: string = "sahithi";
 
-    //BackGround-color
+
+
+  username1: string = "";
+
+
+  //BackGround-color
+
+
+  username2: string = "Akhila sane";
+
+  onNameChange(newValue: string) {
+    console.log('User typed:', newValue);
+    this.username2 = newValue.toUpperCase();
+
+
+  }
+
+
+  message: string = "";
+  onInput(event: Event) {
+    const inputElement = event.target as HTMLInputElement;
+    console.log('current value:', inputElement.value);
+
+  }
+
 
 
 
