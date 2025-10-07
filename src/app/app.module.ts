@@ -5,11 +5,13 @@ import { AppComponent } from './app.component';
 import { CompAComponent } from './compA/compA.component';
 import { FormsModule } from '@angular/forms';
 import { CompBComponent } from './comp-b/comp-b.component';
+import { CompCComponent } from './comp-c/comp-c.component';
 @NgModule({
   declarations: [
     AppComponent,
     CompAComponent,
-    CompBComponent
+    CompBComponent,
+    CompCComponent
   ],
   imports: [
     BrowserModule,
