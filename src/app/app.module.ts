@@ -2,20 +2,16 @@ import { NgModule } from '@angular/core';
 import { BrowserModule } from '@angular/platform-browser';
 
 import { AppComponent } from './app.component';
-import { CompAComponent } from './compA/compA.component';
-import { FormsModule } from '@angular/forms';
-import { CompBComponent } from './comp-b/comp-b.component';
-import { CompCComponent } from './comp-c/comp-c.component';
+import { CompAComponent } from './comp-a/comp-a.component';
+
 @NgModule({
   declarations: [
     AppComponent,
     CompAComponent,
-    CompBComponent,
-    CompCComponent
+
   ],
   imports: [
-    BrowserModule,
-    FormsModule
+    BrowserModule
   ],
   providers: [],
   bootstrap: [AppComponent]
