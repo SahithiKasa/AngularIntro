@@ -29,9 +29,18 @@ export class AppComponent {
    }
 
 
+ parentMessage="Hello welcome to india!";
 
+
+dataFromChild: string="";
+receiveData(data:string){
+   this.dataFromChild = data;
+   console.log(data);
 }
 
+
+
+}
 
 
 

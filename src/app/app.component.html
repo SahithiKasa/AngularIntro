@@ -10,7 +10,9 @@
   [inputStudentDetails] = "StudentDetails" 
   [inputStudentHobbies] = "Hobbies"
   (SendStudent)         = "showStudentMessage($event, 10 , 'IndianLaw' )" 
-  (SendStudentSubjects)="showStudnetBooks($event)">
+  (SendStudentSubjects)="showStudnetBooks($event)"
+   [message]="parentMessage"
+  (childEvent)="receiveData($event)">
 
 </app-comp-a>
 

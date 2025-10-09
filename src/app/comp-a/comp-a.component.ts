@@ -42,15 +42,23 @@ export class CompAComponent {
 
 
 
+@Input() message!:string;
 
 
 
+@Output() childEvent=new EventEmitter<string>();
 
-
-
-
-
-
+sendData() {
+  this.childEvent.emit("Data from child");
 
 }
+}
+
+
+
+
+
+
+
+
 
